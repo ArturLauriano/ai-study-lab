@@ -1,6 +1,6 @@
 # Mapa dos estudos da lousa
 
-Índice reconstruído a partir dos assuntos estudados. Não é uma exportação da lousa original.
+Índice dos assuntos estudados; a [lousa original editável](Lousa_Transformer_e_Quantizacao.excalidraw) acompanha o repositório.
 
 | Seção | Conteúdo |
 | --- | --- |
@@ -13,4 +13,4 @@
 | Não uniforme | Normalização, codebook, matriz de distâncias e argmin |
 | GPTQ, AWQ, QAT | Conceitos de calibração, compensação, reescalonamento e treinamento consciente da quantização |
 
-A apostila e os scripts complementam este mapa. A cena integral será adicionada separadamente em formato .excalidraw, PNG com dados incorporados ou SVG.
+A apostila e os scripts complementam este mapa. Para explorar a cena integral, baixe o arquivo `.excalidraw` e abra-o no Excalidraw; a cópia não depende da sala colaborativa original.
