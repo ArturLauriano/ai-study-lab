@@ -6,7 +6,8 @@ Laboratório pessoal de estudos de inteligência artificial de Artur Lauriano. O
 
 - [Apostila: Transformer e Llama](material/Apostila_Transformer_e_Llama.pdf) — 33 páginas com teoria, diagramas, derivações e exercícios.
 - [Quantização em Python](examples/README.md) — explicações, código e testes.
-- [Mapa da lousa de estudos](material/mapa-estudos.md) — índice temático. A cópia integral da lousa editável ficará nesta pasta quando for exportada.
+- [Lousa original editável (.excalidraw)](material/Lousa_Transformer_e_Quantizacao.excalidraw) — 412 elementos da sessão de estudos, incluindo os diagramas e cálculos passo a passo. Baixe o arquivo e abra pelo menu **Open** do [Excalidraw](https://excalidraw.com/).
+- [Mapa da lousa de estudos](material/mapa-estudos.md) — índice temático.
 
 ## Executar exemplos
 
