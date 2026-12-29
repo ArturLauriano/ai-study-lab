@@ -1,0 +1,15 @@
+name: Python study examples
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest discover -s examples -p 'test_*.py' -v
+      - run: python examples/quantization.py
+      - run: python examples/advanced_quantization.py
